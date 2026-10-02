@@ -158,7 +158,7 @@ function ProximoEvento() {
   const [expanded, setExpanded] = useState(false);
   if (!e) return null;
   return (
-    <section className="evento reveal">
+    <section className={"evento reveal" + (e.imagen ? "" : " evento--sin-media")}>
       <div className="evento__intro">
         <div className="evento__label">{e.label}</div>
         <h2 className="evento__titulo">{e.titulo}</h2>
@@ -187,22 +187,30 @@ function ProximoEvento() {
             {expanded ? "Ver menos" : "Ver más detalles"} <span>{expanded ? "↑" : "↓"}</span>
           </button>
         )}
-        <div className="evento__detalles">
-          <div>
-            <div className="evento__detalle-label">Fecha</div>
-            <div className="evento__detalle-valor">{e.fecha}</div>
+        {(e.fecha || e.lugar || e.entradasUrl) && (
+          <div className="evento__detalles">
+            {e.fecha && (
+              <div>
+                <div className="evento__detalle-label">Fecha</div>
+                <div className="evento__detalle-valor">{e.fecha}</div>
+              </div>
+            )}
+            {e.lugar && (
+              <div>
+                <div className="evento__detalle-label">Lugar</div>
+                <div className="evento__detalle-valor">{e.lugar}</div>
+              </div>
+            )}
+            {e.entradasUrl && (
+              <div>
+                <div className="evento__detalle-label">Entradas</div>
+                <a className="evento__detalle-valor evento__link" href={e.entradasUrl} target="_blank" rel="noopener">
+                  {e.entradasLabel} <span>↗</span>
+                </a>
+              </div>
+            )}
           </div>
-          <div>
-            <div className="evento__detalle-label">Lugar</div>
-            <div className="evento__detalle-valor">{e.lugar}</div>
-          </div>
-          <div>
-            <div className="evento__detalle-label">Entradas</div>
-            <a className="evento__detalle-valor evento__link" href={e.entradasUrl} target="_blank" rel="noopener">
-              {e.entradasLabel} <span>↗</span>
-            </a>
-          </div>
-        </div>
+        )}
       </div>
     </section>
   );

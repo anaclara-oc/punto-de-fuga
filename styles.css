@@ -401,12 +401,23 @@ section {
   align-items: stretch;
 }
 
+.evento--sin-media {
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "intro"
+    "body";
+}
+
 .evento__intro {
   grid-area: intro;
 }
 
 .evento__body {
   grid-area: body;
+}
+
+.evento__body:empty {
+  display: none;
 }
 
 .evento__media {
@@ -525,6 +536,11 @@ a.evento__link:hover {
     grid-template-areas:
       "intro"
       "media"
+      "body";
+  }
+  .evento--sin-media {
+    grid-template-areas:
+      "intro"
       "body";
   }
   .evento__media {

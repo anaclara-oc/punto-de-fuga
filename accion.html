@@ -1106,7 +1106,7 @@
     <span class="lightbox__counter" id="lb-counter"></span>
   </div>
 
-  <script src="datos.js?v=3"></script>
+  <script src="datos.js?v=7"></script>
   <script>
     const params = new URLSearchParams(location.search);
     const id = params.get("id");
@@ -1230,12 +1230,14 @@
         { label: "Realización", key: "realizacion" },
       ];
       const ficha = a.ficha || {};
+      // fichaLabels (opcional) permite renombrar etiquetas solo para esta acción
+      const fichaLabels = a.fichaLabels || {};
       fichaGrid.innerHTML = fichaFields.map(f => {
         const val = ficha[f.key];
         const display = Array.isArray(val) ? val.join("<br>") : val || null;
         if (!display) return "";
         return '<div class="ficha-item">'
-          + '<div class="ficha-item-label">' + f.label + '</div>'
+          + '<div class="ficha-item-label">' + (fichaLabels[f.key] || f.label) + '</div>'
           + '<div class="ficha-item-value">' + display + '</div>'
           + '</div>';
       }).join("");

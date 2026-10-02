@@ -43,19 +43,8 @@ window.PDF_DATA = {
 
   proximoEvento: {
     label: "Próximamente",
-    titulo: "FIC 2026 · 7ma edición",
-    subtitulo: "Punto de Fuga presenta CAPAS",
-    parrafos: [
-      "Capas es una performance site specific co-creada e interpretada por mujeres que exploran, desde la danza aérea, la iluminación escénica y el lenguaje audiovisual, la potencia de despojarse; despojarse de lo que cubre, de lo que pesa, de lo que históricamente se ha adherido al cuerpo como una segunda piel.",
-      "Seis mujeres en escena se desplazan e interactúan entre sí, con el público y con el espacio arquitectónico, transformándolo en un territorio compartido.",
-      "Proyectan fragmentos de sus imágenes; sus rostros se entrelazan, se iluminan mutuamente y, mediante el uso de software interactivo, construyen una trama de sostén, de encuentro, de imaginación de otros mundos posibles.",
-    ],
-    imagen: "assets/acciones/fic-proximo-evento.jpg",
-    fecha: "Sábado 26 de septiembre · 20:30 hs",
-    lugar: "Teatro Solís · Sala Zavala Muniz",
-    entradasLabel: "Comprar entradas",
-    entradasUrl: "https://tickantel.com.uy/inicio/espectaculo/40021226/espectaculo/Capas%20-%20FIC?32",
-    link: "https://www.ficuruguay.com",
+    titulo: "Estén atentxs",
+    subtitulo: "Se viene algo nuevo: muy pronto les contamos las novedades de Punto de Fuga.",
   },
 
   accionesMeta: {
@@ -64,6 +53,41 @@ window.PDF_DATA = {
   },
 
   acciones: [
+    {
+      slug: "capas-fic-2026",
+      year: "2026",
+      mes: "Septiembre",
+      title: "CAPAS · FIC 2026",
+      sub: "Festival Internacional de Circo Uruguay · 7ma edición",
+      tipo: "Performance",
+      lugar: "Teatro Solís · Sala Zavala Muniz",
+      imagen: "assets/acciones/capas-fic-2026/portada.jpg",
+      descripcion: "Capas es una performance site specific co-creada e interpretada por mujeres que exploran, desde la danza aérea, la iluminación escénica y el lenguaje audiovisual, la potencia de despojarse; despojarse de lo que cubre, de lo que pesa, de lo que históricamente se ha adherido al cuerpo como una segunda piel.<br><br>Seis mujeres en escena se desplazan e interactúan entre sí, con el público y con el espacio arquitectónico, transformándolo en un territorio compartido.<br><br>Proyectan fragmentos de sus imágenes; sus rostros se entrelazan, se iluminan mutuamente y, mediante el uso de software interactivo, construyen una trama de sostén, de encuentro, de imaginación de otros mundos posibles.<br><br>Presentada el sábado 26 de septiembre de 2026 en el FIC Uruguay.",
+      ficha: {
+        direccion: "Diego Ruella",
+        cocreacion: "Punto de Fuga",
+        elenco: ["Agustina Leiva", "Anaclara Oyenart", "Elisa Acosta", "Florencia Mazzucco", "Leticia Moreno", "Stella Peña"],
+        visuales: ["Agustina Leiva", "Anaclara Oyenart"],
+        audio: "Stella Peña",
+        textos: "Florencia Mazzucco",
+        luces: "Belén Perini",
+        vestuario: "Carla Torres",
+        registro: "Reinaldo Altamirano",
+      },
+      fichaLabels: {
+        elenco: "Intérpretes",
+        audio: "Edición y mezcla de audio",
+        textos: "Edición de textos",
+        luces: "Luces",
+        registro: "Fotografía",
+      },
+      galeria: [
+        {
+          seccion: "Registro",
+          fotos: Array.from({ length: 39 }, (_, i) => `assets/acciones/capas-fic-2026/galeria/fic-${String(i + 1).padStart(2, "0")}.webp`),
+        },
+      ],
+    },
     {
       slug: "tramas-colectivas",
       year: "2026",
@@ -263,6 +287,7 @@ window.PDF_DATA = {
         },
       ],
       videos: [
+        { label: "Bosque y Arroyo", src: "assets/acciones/fugas-al-este/bosque/bosque_video-1.mp4" },
         { url: "https://youtu.be/sQ1paWXxGUY", thumb: "https://img.youtube.com/vi/sQ1paWXxGUY/hqdefault.jpg", label: "Registro audiovisual" },
       ],
     },
