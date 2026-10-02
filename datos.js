@@ -90,6 +90,9 @@ window.PDF_DATA = {
       graficas: [
         "assets/acciones/capas-fic-2026/grafica.jpg",
       ],
+      videos: [
+        { label: "Resumen", src: "assets/acciones/capas-fic-2026/capas-fic_video-1.mp4" },
+      ],
     },
     {
       slug: "tramas-colectivas",
