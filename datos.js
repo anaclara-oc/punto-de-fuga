@@ -61,7 +61,7 @@ window.PDF_DATA = {
       sub: "Festival Internacional de Circo Uruguay · 7ma edición",
       tipo: "Performance",
       lugar: "Teatro Solís · Sala Zavala Muniz",
-      imagen: "assets/acciones/capas-fic-2026/portada.jpg",
+      imagen: "assets/acciones/capas-fic-2026/portada.webp",
       descripcion: "Capas es una performance site specific co-creada e interpretada por mujeres que exploran, desde la danza aérea, la iluminación escénica y el lenguaje audiovisual, la potencia de despojarse; despojarse de lo que cubre, de lo que pesa, de lo que históricamente se ha adherido al cuerpo como una segunda piel.<br><br>Seis mujeres en escena se desplazan e interactúan entre sí, con el público y con el espacio arquitectónico, transformándolo en un territorio compartido.<br><br>Proyectan fragmentos de sus imágenes; sus rostros se entrelazan, se iluminan mutuamente y, mediante el uso de software interactivo, construyen una trama de sostén, de encuentro, de imaginación de otros mundos posibles.<br><br>Presentada el sábado 26 de septiembre de 2026 en el FIC Uruguay.",
       ficha: {
         direccion: "Diego Ruella",
@@ -86,6 +86,9 @@ window.PDF_DATA = {
           seccion: "Registro",
           fotos: Array.from({ length: 39 }, (_, i) => `assets/acciones/capas-fic-2026/galeria/fic-${String(i + 1).padStart(2, "0")}.webp`),
         },
+      ],
+      graficas: [
+        "assets/acciones/capas-fic-2026/grafica.jpg",
       ],
     },
     {
