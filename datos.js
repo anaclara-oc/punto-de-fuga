@@ -12,8 +12,8 @@ window.PDF_DATA = {
       "Somos un colectivo artístico que surge en 2022 a partir de la convergencia de intereses, preguntas y procesos de investigación en torno a la creación escénica contemporánea.",
       "A partir de la creación de poéticas corporales en juego con la luz, el espacio, y la gravedad- en diálogo constante con el lenguaje audiovisual y el paisaje sonoro- desarrollamos propuestas que dialogan con cada entorno, generando experiencias sensibles e innovadoras que favorecen el encuentro con nuevos públicos.",
     ],
-    dossierUrl: "assets/dossier colectivo_2026-.pdf",
-    dossierNombre: "dossier-colectivo-2026.pdf",
+    dossierUrl: "assets/dossier colectivo_2026-27-_compressed.pdf",
+    dossierNombre: "dossier-colectivo-2026-27.pdf",
   },
 
   somos: {
@@ -41,11 +41,9 @@ window.PDF_DATA = {
     ],
   },
 
-  proximoEvento: {
-    label: "Próximamente",
-    titulo: "Estén atentxs",
-    subtitulo: "Se viene algo nuevo: muy pronto les contamos las novedades de Punto de Fuga.",
-  },
+  // Anuncio "Próximamente": en null no se muestra. Para volver a usarlo, cambiar null por un objeto así:
+  // { label: "Próximamente", titulo: "Estén atentxs", subtitulo: "Se viene algo nuevo: muy pronto les contamos las novedades de Punto de Fuga." }
+  proximoEvento: null,
 
   accionesMeta: {
     num: "Acciones",
@@ -100,10 +98,10 @@ window.PDF_DATA = {
       title: "Tramas Colectivas",
       sub: "Proyecto Fortalecimiento de las Artes",
       tipo: "Proyecto",
-      lugar: "Plaza Liber seregni / Espacio modelo / Balcón del Cerro / Plaza Feminnista Las Pioneras",
+      lugar: "Plaza Liber seregni / Espacio modelo / Balcón del Cerro / Espacio Feminista Las Pioneras",
       destacado: true,
       imagen: "assets/acciones/tramas-colectivas/portada.jpg",
-      descripcion: "Tramas Colectivas es un proyecto de intervención comunitaria que busca tejer redes entre creadoras, espacios y comunidades, una apuesta colectiva por la sostenibilidad de las prácticas artísticas independientes en Montevideo.<br><br>Fue premiado por el Programa Fortalecimiento de las Artes de la Intendencia de Montevideo, en la categoría Danza - proyectos especiales.<br><br>Fue desarrollado en 2026 en 4 municipios de la Ciudad de Montevideo: Espacio Modelo - municipio D, Espacio Plaza Las Pioneras - municipio C, Espacio Balcón del Cerro - municipio A y Plaza Líber Seregni - municipio B.",
+      descripcion: "Tramas Colectivas es un proyecto de intervención comunitaria que busca tejer redes entre creadoras, espacios y comunidades, una apuesta colectiva por la sostenibilidad de las prácticas artísticas independientes en Montevideo.<br><br>Fue premiado por el Programa Fortalecimiento de las Artes de la Intendencia de Montevideo, en la categoría Danza - proyectos especiales.<br><br>Fue desarrollado en 2026 en 4 municipios de la Ciudad de Montevideo: Espacio Modelo - municipio D, Espacio Feminista Las Pioneras - municipio C, Espacio Balcón del Cerro - municipio A y Plaza Líber Seregni - municipio B.",
       ficha: {
         direccion: "Diego Ruella",
         cocreacion: "Punto de Fuga",
@@ -253,8 +251,8 @@ window.PDF_DATA = {
           ],
         },
         {
-          seccion: "Plaza Feminista Las Pioneras",
-          fotos: [],
+          seccion: "Espacio Feminista Las Pioneras",
+          fotos: Array.from({ length: 41 }, (_, i) => `assets/acciones/tramas-colectivas/espacio-feminista-las-pioneras/pioneras-${String(i + 1).padStart(2, "0")}.webp`),
         },
       ],
       graficas: [
@@ -423,9 +421,9 @@ window.PDF_DATA = {
       title: "29M Pioneras _ Arte, cuerpo y feminismos en el espacio público",
       sub: "Taller gratuito + intervención escénica",
       tipo: "Intervención",
-      lugar: "Plaza Las Pioneras · Municipio C",
+      lugar: "Espacio Feminista Las Pioneras · Municipio C",
       imagen: "assets/acciones/29m-pioneras/portada.jpg",
-      descripcion: "Proyecto apoyado por el Fondo Municipal de Cultura Comunitaria del Municipio C.<br><br>En el marco de Marzo, mes de la reflexión y visibilización de la igualdad de género y los derechos de las mujeres, desarrollamos una jornada abierta que combinó un taller gratuito de danza aérea y una intervención artística en la Plaza Las Pioneras. A través del movimiento y la ocupación poética del espacio público, la propuesta buscó generar instancias de encuentro, visibilización y reflexión colectiva en torno a los cuerpos, los territorios y las luchas feministas.",
+      descripcion: "Proyecto apoyado por el Fondo Municipal de Cultura Comunitaria del Municipio C.<br><br>En el marco de Marzo, mes de la reflexión y visibilización de la igualdad de género y los derechos de las mujeres, desarrollamos una jornada abierta que combinó un taller gratuito de danza aérea y una intervención artística en el Espacio Feminista Las Pioneras. A través del movimiento y la ocupación poética del espacio público, la propuesta buscó generar instancias de encuentro, visibilización y reflexión colectiva en torno a los cuerpos, los territorios y las luchas feministas.",
       ficha: {
         direccion: "Diego Ruella",
         elenco: ["Agustina Leiva", "Anaclara Oyenart", "Elisa Acosta", "Florencia Mazzucco", "Leticia Moreno", "Stella Peña"],
