@@ -355,6 +355,55 @@
       text-transform: uppercase;
     }
 
+    /* OBRA COMPLETA: botón en el hero + botón debajo de los videos */
+    .hero-quicknav a.quicknav-obra {
+      color: #fff;
+      background: var(--accent);
+      border-color: var(--accent);
+      margin-right: auto;
+    }
+
+    .hero-quicknav a.quicknav-obra:hover,
+    .hero-quicknav a.quicknav-obra:focus-visible {
+      background: var(--fg);
+      border-color: var(--fg);
+    }
+
+    @media (max-width: 600px) {
+      .hero-quicknav a.quicknav-obra {
+        flex: 1 0 100%;
+        font-size: 13px;
+        padding: 14px 16px;
+        text-align: center;
+        margin: 0 0 0.35rem;
+      }
+    }
+
+    .video-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 2rem;
+      padding: 14px 22px;
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--fg);
+      background: #fff;
+      border: 1px solid #fff;
+      transition: background 0.2s, color 0.2s, border-color 0.2s;
+    }
+
+    .video-cta:hover,
+    .video-cta:focus-visible {
+      color: #fff;
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
     .video-card__thumb--yt iframe {
       position: absolute;
       inset: 0;
@@ -989,6 +1038,7 @@
         </div>
       </div>
       <div class="hero-quicknav" id="hero-quicknav">
+        <a class="quicknav-obra" data-obra href="#" target="_blank" rel="noopener" style="display:none"><span data-obra-label></span> <span aria-hidden="true">↗</span></a>
         <a href="#hero-text" id="quicknav-sobre" style="display:none">Sobre la acción</a>
         <a href="#gallery-section" data-target="gallery-section">Galería</a>
         <a href="#ficha-section" data-target="ficha-section">Ficha técnica</a>
@@ -1024,6 +1074,7 @@
     <div class="video-inner">
       <p class="video-label">— Videos y spots</p>
       <div class="video-grid" id="video-grid"></div>
+      <a class="video-cta" data-obra href="#" target="_blank" rel="noopener" style="display:none"><span data-obra-label></span> <span aria-hidden="true">↗</span></a>
     </div>
   </div>
 
@@ -1106,7 +1157,7 @@
     <span class="lightbox__counter" id="lb-counter"></span>
   </div>
 
-  <script src="datos.js?v=10"></script>
+  <script src="datos.js?v=11"></script>
   <script>
     const params = new URLSearchParams(location.search);
     const id = params.get("id");
@@ -1154,6 +1205,18 @@
         const m = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/))([\w-]{11})/);
         return m ? m[1] : null;
       };
+
+      // Obra completa (YouTube): botón del hero y botón debajo de los videos
+      if (a.obraCompleta) {
+        document.getElementById("video-section").style.display = "";
+        const label = a.obraCompleta.label || "Ver obra completa";
+        document.querySelectorAll("[data-obra]").forEach(el => {
+          el.href = a.obraCompleta.url;
+          el.querySelector("[data-obra-label]").textContent = label;
+          el.setAttribute("aria-label", label + " en YouTube (se abre en otra pestaña)");
+          el.style.display = "";
+        });
+      }
 
       if (a.videos && a.videos.length) {
         document.getElementById("video-section").style.display = "";

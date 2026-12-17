@@ -91,6 +91,9 @@ window.PDF_DATA = {
       videos: [
         { label: "Resumen", src: "assets/acciones/capas-fic-2026/capas-fic_video-1.mp4" },
       ],
+      // Función completa en YouTube (opcional): botón arriba + botón debajo de los videos.
+      // "t=1s" hace que arranque al inicio y no donde cada persona dejó de verlo.
+      obraCompleta: { url: "https://www.youtube.com/watch?v=Ke5_9nHeoAc&t=1s", label: "Ver obra completa" },
     },
     {
       slug: "tramas-colectivas",
